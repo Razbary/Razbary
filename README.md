@@ -1,20 +1,27 @@
-<div align="center">
-
-# Hey, I'm Jay
-
-**Minecraft: Java Edition plugin and discord.js Discord bot developer.**
-
-Founder of [Vunsh Productions](https://vunsh.xyz/). I also built and actively run [The Timeless SMP](#the-timeless-smp), a live vanilla survival network.
-
-<img src="https://skillicons.dev/icons?i=js,nodejs,discordjs,java,gradle,git,linux" alt="JavaScript, Node.js, discord.js, Java, Gradle, Git, and Linux" />
-
-</div>
-
 ## About
 
 I'm 18. I started teaching myself software programming during Covid when I was 12, starting with Discord bots in JavaScript using discord.js. That's where I learned to build things real people use every day. I moved onto Java and have been writing Minecraft: Java Edition plugins since I was 17. Most of what I make is running on a live network, not sitting in a demo repo.
 
 I actively develop and maintain **Hourglass**, a custom plugin suite that runs The Timeless SMP that includes staff and moderation tools, Discord<->Minecraft account linking, visual effect cosmetics, quests, homes, teleports, and the other survival systems the server uses. I also maintain the resource pack and datapack on the network. The Hourglass plugin source is private because it is production code.
+
+## Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=java,js,ts,nodejs,py,html,css,cs&perline=8" alt="Java, JavaScript, TypeScript, Node.js, Python, HTML, CSS, and C#" />
+<img src="https://skillicons.dev/icons?i=discordjs,react,nextjs,express,mysql,postgres,sqlite,mongodb&perline=8" alt="discord.js, React, Next.js, Express, MySQL, PostgreSQL, SQLite, and MongoDB" />
+<img src="https://skillicons.dev/icons?i=redis,prisma,supabase,gradle,maven,docker,git,linux&perline=8" alt="Redis, Prisma, Supabase, Gradle, Maven, Docker, Git, and Linux" />
+
+</div>
+
+| Inventory slot | Equipped tools |
+| --- | --- |
+| Frontend | JavaScript, TypeScript, HTML/CSS, React, Next.js |
+| Backend | Java, Node.js, Python, C# (basic), discord.js, Express, Mongoose |
+| Minecraft | Paper, Spigot/Bukkit, CraftBukkit, NMS, Velocity, BungeeCord, Fabric |
+| Data stores | MySQL, SQLite, PostgreSQL, MariaDB, H2, MongoDB, Redis, Supabase, Prisma |
+| Infrastructure | Linux, Docker, Gradle, Maven, Vercel, SSH, SFTP |
+| Toolkit | Git, GitHub, VS Code |
 
 ## Featured
 
@@ -28,11 +35,8 @@ Vanilla survival, Java and Bedrock. I operate the network and write the custom p
   <a href="https://discord.gg/timelesssmp">
     <img src="https://img.shields.io/badge/Discord-The%20Timeless%20SMP-5865F2?logo=discord&logoColor=white" alt="Join the Timeless SMP Discord" />
   </a>
-  &nbsp;
-  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.mcstatus.io%2Fv2%2Fstatus%2Fjava%2Fplay.timelesssmp.org&query=%24.players.online&label=online&color=2ea44f" alt="Live player count" />
-  <br />
   <a href="https://api.mcstatus.io/v2/status/java/play.timelesssmp.org">
-    <img src="https://api.mcstatus.io/v2/widget/java/play.timelesssmp.org" alt="Live status and player count for play.timelesssmp.org" width="480" />
+    <img src="https://mcapi.tr/api/v1/banner/play.timelesssmp.org?style=modern&size=large&showPing=false&transparent=true" alt="Live status for play.timelesssmp.org" width="480" />
   </a>
 </div>
 
