@@ -35,6 +35,7 @@ Vanilla survival, Java and Bedrock. I operate the network and write the custom p
   <a href="https://discord.gg/timelesssmp">
     <img src="https://img.shields.io/badge/Discord-The%20Timeless%20SMP-5865F2?logo=discord&logoColor=white" alt="Join the Timeless SMP Discord" />
   </a>
+  <br />
   <a href="https://api.mcstatus.io/v2/status/java/play.timelesssmp.org">
     <img src="https://mcapi.tr/api/v1/banner/play.timelesssmp.org?style=modern&size=large&showPing=false&transparent=true" alt="Live status for play.timelesssmp.org" width="480" />
   </a>
